@@ -66,7 +66,7 @@ npm run dev:all
 
 Then open [http://localhost:5173](http://localhost:5173).
 
-**Windows:** After `npm install` and `.env` setup, you can double-click **`start.bat`** in the project folder. It opens a separate console window running `npm run dev:all`, waits a few seconds for the dev servers to start, then opens the app in your default browser. Close that console window when you are done to stop the processes.
+**Windows (`start.bat`):** At the repo root, `start.bat` is a small optional helper (a few lines) that does the same as the commands above: it `cd`s to this folder, opens a **new** Command Prompt titled “Grammar Tool” running `npm run dev:all`, waits **about four seconds** so Vite can start listening, then opens `http://localhost:5173` in your default browser. Run `npm install` and configure `.env` first, same as for the manual flow. When you are finished, close that “Grammar Tool” window to stop the dev server and proxy.
 
 - **Port 5173** — Vite dev server (the page you use)
 - **Port 3001** — Express proxy for the Anthropic API (needed for Claude)
