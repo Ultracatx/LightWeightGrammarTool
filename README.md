@@ -2,12 +2,15 @@
 
 A **self-hosted** web app that improves grammar and style with AI. You bring your own API key from [Anthropic](https://www.anthropic.com/) or [OpenAI](https://openai.com/)—no subscription to a separate “grammar” product.
 
+It is **super lightweight**: one simple page to open when you need a polish, not a heavy suite or an extension that follows you everywhere. If **English is your second language** and you write in lots of different apps (email, docs, chat, tickets), keeping this tab or a self-hosted URL handy is an easy way to drop in a paragraph, improve the grammar and flow, and paste it back—without relying on flaky live scanning in every browser tab.
+
 ## Why use this instead of a paid grammar service?
 
 Popular grammar tools often charge a monthly fee, inject scripts into every site you visit, or run **live scanning** in the browser. That can feel heavy, flaky, or intrusive.
 
 This project is different:
 
+- **Small surface area** — Few moving parts compared with big grammar products; you run a tiny dev stack or a static build plus an optional proxy for Claude.
 - **Copy, paste, done** — You paste text into one page. There is no always-on extension, no red underlines chasing your cursor across the whole web, and none of the odd behavior that sometimes comes with live scanning.
 - **You control the stack** — Run it on your machine or on a server you trust. Your text goes to the AI provider you configure, not to a black-box grammar SaaS.
 - **Pay only for API usage** — You pay Anthropic or OpenAI for tokens, not for a dedicated grammar-subscription tier.
