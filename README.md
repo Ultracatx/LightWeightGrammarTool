@@ -66,6 +66,8 @@ npm run dev:all
 
 Then open [http://localhost:5173](http://localhost:5173).
 
+**Windows:** After `npm install` and `.env` setup, you can double-click **`start.bat`** in the project folder. It opens a separate console window running `npm run dev:all`, waits a few seconds for the dev servers to start, then opens the app in your default browser. Close that console window when you are done to stop the processes.
+
 - **Port 5173** — Vite dev server (the page you use)
 - **Port 3001** — Express proxy for the Anthropic API (needed for Claude)
 
