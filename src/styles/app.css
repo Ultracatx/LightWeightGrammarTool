@@ -119,6 +119,30 @@ body {
   letter-spacing: 0.04em;
 }
 
+.field-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.btn-clear {
+  font-family: var(--font);
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 2px 8px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.btn-clear:hover {
+  color: var(--error);
+  border-color: var(--error);
+}
+
 .field-optional {
   font-weight: 400;
   text-transform: none;
@@ -127,13 +151,13 @@ body {
 
 /* ── Textareas ── */
 .textarea {
-  font-family: var(--mono);
+  font-family: var(--font);
   font-size: 0.9375rem;
   line-height: 1.6;
   padding: 12px;
   border: 1px solid var(--border);
   border-radius: 6px;
-  background: #fafafa;
+  background: #ffffff;
   color: var(--text);
   resize: vertical;
   width: 100%;
@@ -154,7 +178,6 @@ body {
 .instructions-textarea {
   min-height: 64px;
   resize: none;
-  font-family: var(--font);
 }
 
 /* ── Buttons ── */
@@ -215,14 +238,14 @@ body {
 }
 
 .output-text {
-  font-family: var(--mono);
+  font-family: var(--font);
   font-size: 0.9375rem;
   line-height: 1.6;
   white-space: pre-wrap;
   word-break: break-word;
   color: var(--text);
   padding: 12px;
-  background: #fafafa;
+  background: #ffffff;
   border: 1px solid var(--border);
   border-radius: 6px;
 }
@@ -247,8 +270,17 @@ body {
   100% { content: ''; }
 }
 
-/* ── Refinement ── */
+/* ── Panel tints ── */
+.input-panel {
+  background: #f0f6ff;
+}
+
+.output-panel {
+  background: #f0faf4;
+}
+
 .refinement-panel {
+  background: #f8f5ff;
   border-style: dashed;
 }
 
@@ -263,7 +295,7 @@ body {
   padding: 9px 12px;
   border: 1px solid var(--border);
   border-radius: 6px;
-  background: #fafafa;
+  background: #ffffff;
   color: var(--text);
   flex: 1;
   outline: none;

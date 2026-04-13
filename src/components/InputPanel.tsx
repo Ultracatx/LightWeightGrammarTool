@@ -23,10 +23,22 @@ export function InputPanel({
   }
 
   return (
-    <div className="panel">
-      <label className="field-label" htmlFor="input-text">
-        Text to improve
-      </label>
+    <div className="panel input-panel">
+      <div className="field-label-row">
+        <label className="field-label" htmlFor="input-text">
+          Text to improve
+        </label>
+        {inputText && (
+          <button
+            className="btn-clear"
+            type="button"
+            onClick={() => setInputText('')}
+            aria-label="Clear input"
+          >
+            Clear
+          </button>
+        )}
+      </div>
       <textarea
         id="input-text"
         className="textarea main-textarea"
